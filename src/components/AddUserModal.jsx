@@ -1,5 +1,5 @@
 "use client";
-import { Envelope } from "@gravity-ui/icons";
+import { EnvelopeOpen } from "@gravity-ui/icons";
 import { Button, Input, Label, Modal, Surface, TextField } from "@heroui/react";
 
 const AddUserModal = ({ addUser }) => {
@@ -13,7 +13,7 @@ const AddUserModal = ({ addUser }) => {
                             <Modal.CloseTrigger />
                             <Modal.Header>
                                 <Modal.Icon className="bg-accent-soft text-accent-soft-foreground">
-                                    <Envelope className="size-5" />
+                                    <EnvelopeOpen className="size-5" />
                                 </Modal.Icon>
                                 <Modal.Heading>Add User</Modal.Heading>
                             </Modal.Header>
